@@ -78,6 +78,10 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Data files
+data/
+*.csv
+
 # IPython
 profile_default/
 ipython_config.py
